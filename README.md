@@ -259,3 +259,7 @@ SHA256SUMS.txt beside the ZIP verifies the archive. The manifest inside the ZIP 
 
 MIT — see [`LICENSE`](./LICENSE).
 
+
+---
+
+Part of [Sector 0 Cyber](https://sector0cyber.com)
